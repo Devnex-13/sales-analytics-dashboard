@@ -1,0 +1,301 @@
+Ticket ID,Created Date,Channel,Issue Type,Priority,Region,Assigned Team,First Response (hrs),Resolution (hrs),SLA Status,CSAT,Ticket Status,Escalated
+TKT-0202,2025-01-01,Live Chat,Integrations,P2,South America,Knowledge Services,7.2,17.2,Missed,3,Resolved,No
+TKT-0271,2025-01-01,Phone,Integrations,P1,South America,Customer Success,2.0,67.8,Missed,4,Resolved,Yes
+TKT-0064,2025-01-02,Email,Integrations,P2,APAC,Technical Support,1.0,22.8,Met,5,Resolved,No
+TKT-0280,2025-01-02,Live Chat,Billing,P4,South America,Customer Success,16.4,24.5,Met,5,Resolved,No
+TKT-0190,2025-01-03,Live Chat,Integrations,P3,South America,Knowledge Services,0.6,50.7,Met,3,Resolved,No
+TKT-0205,2025-01-03,Web Form,Access,P2,APAC,Knowledge Services,3.5,33.8,Met,5,Open,Yes
+TKT-0003,2025-01-04,Social Media,How-to,P3,North America,Customer Success,2.4,52.4,Met,3,Resolved,No
+TKT-0220,2025-01-04,Email,Access,P2,South America,Customer Success,0.9,11.9,Met,4,Resolved,Yes
+TKT-0285,2025-01-05,Phone,How-to,P2,North America,Knowledge Services,6.4,34.9,Missed,4,Pending,No
+TKT-0087,2025-01-06,Live Chat,Billing,P2,North America,Technical Support,3.6,27.2,Met,5,Open,Yes
+TKT-0117,2025-01-06,Phone,Billing,P2,South America,Technical Support,0.7,41.3,Met,4,Resolved,No
+TKT-0192,2025-01-06,Phone,Integrations,P4,North America,Knowledge Services,18.0,65.2,Met,4,Pending,No
+TKT-0231,2025-01-06,Live Chat,How-to,P3,South America,Technical Support,12.1,40.3,Missed,3,Resolved,No
+TKT-0180,2025-01-07,Live Chat,Integrations,P2,South America,Knowledge Services,7.8,39.9,Missed,2,Resolved,No
+TKT-0067,2025-01-09,Phone,Integrations,P2,EMEA,Knowledge Services,4.1,50.1,Missed,4,Resolved,No
+TKT-0120,2025-01-09,Live Chat,How-to,P3,EMEA,Technical Support,3.7,28.1,Met,4,Resolved,No
+TKT-0243,2025-01-09,Web Form,Integrations,P4,APAC,Customer Success,7.7,19.8,Met,3,Resolved,No
+TKT-0277,2025-01-09,Live Chat,Technical Support,P3,APAC,Knowledge Services,17.7,37.6,Missed,1,Resolved,No
+TKT-0021,2025-01-10,Phone,How-to,P4,APAC,Customer Success,17.1,52.1,Met,3,Resolved,No
+TKT-0252,2025-01-10,Email,Integrations,P4,South America,Knowledge Services,5.1,43.8,Met,4,Resolved,No
+TKT-0085,2025-01-11,Email,Access,P3,North America,Customer Success,17.1,37.7,Missed,3,Resolved,No
+TKT-0024,2025-01-12,Web Form,How-to,P4,EMEA,Customer Success,8.0,33.4,Met,4,Resolved,No
+TKT-0058,2025-01-12,Live Chat,Access,P4,North America,Knowledge Services,11.1,52.0,Met,4,Resolved,No
+TKT-0270,2025-01-13,Web Form,Integrations,P3,APAC,Knowledge Services,28.0,35.0,Missed,4,Resolved,No
+TKT-0165,2025-01-14,Email,Technical Support,P1,EMEA,Customer Success,1.3,47.9,Missed,5,Resolved,No
+TKT-0263,2025-01-14,Live Chat,Integrations,P3,APAC,Knowledge Services,13.0,54.9,Missed,4,Resolved,No
+TKT-0123,2025-01-16,Web Form,How-to,P3,South America,Customer Success,21.8,57.3,Missed,3,Open,No
+TKT-0006,2025-01-17,Phone,Technical Support,P3,APAC,Technical Support,3.6,33.5,Met,4,Pending,No
+TKT-0142,2025-01-17,Email,Billing,P3,South America,Knowledge Services,1.8,35.2,Met,4,Resolved,No
+TKT-0298,2025-01-18,Phone,Access,P2,South America,Customer Success,5.3,7.2,Missed,5,Resolved,No
+TKT-0182,2025-01-19,Live Chat,Technical Support,P4,EMEA,Technical Support,23.0,65.9,Met,5,Resolved,No
+TKT-0062,2025-01-21,Web Form,Technical Support,P4,South America,Customer Success,8.5,53.1,Met,5,Open,No
+TKT-0184,2025-01-21,Social Media,Integrations,P4,EMEA,Knowledge Services,24.4,45.3,Missed,2,Resolved,No
+TKT-0241,2025-01-21,Email,Technical Support,P3,APAC,Knowledge Services,7.2,21.6,Met,5,Resolved,No
+TKT-0268,2025-01-21,Live Chat,Billing,P4,APAC,Customer Success,18.7,52.0,Met,4,Resolved,No
+TKT-0029,2025-01-22,Live Chat,Billing,P3,South America,Customer Success,1.9,52.4,Met,4,Resolved,No
+TKT-0137,2025-01-22,Email,How-to,P3,North America,Knowledge Services,21.1,51.5,Missed,4,Open,No
+TKT-0030,2025-01-23,Web Form,How-to,P4,APAC,Knowledge Services,13.9,64.8,Met,4,Resolved,No
+TKT-0099,2025-01-23,Live Chat,How-to,P2,North America,Knowledge Services,5.7,11.7,Missed,3,Pending,Yes
+TKT-0161,2025-01-23,Email,Access,P3,EMEA,Knowledge Services,24.5,77.4,Missed,1,Resolved,No
+TKT-0181,2025-01-24,Live Chat,Billing,P3,North America,Knowledge Services,6.3,42.0,Met,4,Resolved,No
+TKT-0065,2025-01-26,Social Media,Access,P3,EMEA,Knowledge Services,24.0,66.5,Missed,3,Resolved,No
+TKT-0005,2025-01-28,Email,Access,P3,APAC,Technical Support,16.0,40.1,Missed,1,Pending,No
+TKT-0255,2025-01-28,Email,Access,P3,North America,Knowledge Services,17.6,42.6,Missed,3,Resolved,No
+TKT-0016,2025-01-29,Email,Billing,P4,North America,Knowledge Services,0.6,36.2,Met,1,Resolved,No
+TKT-0057,2025-01-29,Live Chat,How-to,P3,South America,Technical Support,6.6,13.2,Met,4,Resolved,No
+TKT-0077,2025-01-30,Email,Access,P3,South America,Knowledge Services,12.8,29.1,Missed,2,Pending,No
+TKT-0102,2025-01-30,Live Chat,Integrations,P3,South America,Customer Success,1.1,55.2,Met,4,Resolved,No
+TKT-0095,2025-01-31,Email,Integrations,P4,APAC,Technical Support,17.1,65.6,Met,4,Resolved,No
+TKT-0144,2025-02-01,Phone,Access,P3,EMEA,Customer Success,16.4,23.5,Missed,1,Resolved,No
+TKT-0287,2025-02-02,Email,Billing,P3,APAC,Knowledge Services,9.5,19.4,Met,4,Open,No
+TKT-0034,2025-02-03,Web Form,Billing,P2,South America,Customer Success,2.7,32.7,Met,5,Resolved,No
+TKT-0296,2025-02-03,Live Chat,Integrations,P3,APAC,Knowledge Services,0.7,41.3,Met,5,Resolved,No
+TKT-0041,2025-02-04,Social Media,Billing,P4,EMEA,Customer Success,20.9,22.6,Met,3,Resolved,No
+TKT-0069,2025-02-04,Live Chat,Access,P4,EMEA,Customer Success,1.5,10.1,Met,4,Resolved,No
+TKT-0199,2025-02-05,Web Form,Billing,P3,North America,Knowledge Services,19.8,49.8,Missed,5,Resolved,No
+TKT-0232,2025-02-05,Live Chat,How-to,P2,North America,Customer Success,8.0,28.6,Missed,4,Resolved,No
+TKT-0279,2025-02-05,Web Form,Integrations,P3,North America,Knowledge Services,6.8,25.6,Met,5,Resolved,No
+TKT-0163,2025-02-06,Web Form,Billing,P4,South America,Knowledge Services,18.8,60.5,Met,5,Resolved,No
+TKT-0234,2025-02-06,Web Form,Billing,P3,South America,Technical Support,13.9,55.9,Missed,3,Resolved,No
+TKT-0068,2025-02-07,Live Chat,Integrations,P4,North America,Knowledge Services,2.7,8.4,Met,4,Resolved,No
+TKT-0247,2025-02-07,Email,Access,P3,North America,Knowledge Services,11.7,29.1,Met,5,Resolved,Yes
+TKT-0092,2025-02-08,Live Chat,Billing,P1,South America,Customer Success,1.5,45.3,Missed,2,Resolved,No
+TKT-0116,2025-02-09,Web Form,How-to,P3,South America,Technical Support,27.0,29.2,Missed,5,Resolved,No
+TKT-0172,2025-02-09,Live Chat,How-to,P2,EMEA,Knowledge Services,2.2,13.8,Met,4,Resolved,No
+TKT-0114,2025-02-11,Web Form,Billing,P2,APAC,Technical Support,3.9,5.2,Met,4,Open,No
+TKT-0264,2025-02-11,Email,Billing,P4,North America,Knowledge Services,7.0,87.8,Met,5,Resolved,Yes
+TKT-0278,2025-02-13,Email,Access,P3,APAC,Knowledge Services,9.9,37.1,Met,4,Pending,No
+TKT-0170,2025-02-14,Social Media,How-to,P2,North America,Technical Support,5.9,7.8,Missed,1,Resolved,No
+TKT-0023,2025-02-15,Live Chat,Access,P1,EMEA,Knowledge Services,2.5,32.3,Missed,1,Resolved,No
+TKT-0253,2025-02-15,Phone,Billing,P4,EMEA,Customer Success,19.8,42.5,Met,3,Pending,No
+TKT-0044,2025-02-16,Web Form,Technical Support,P4,APAC,Technical Support,13.7,45.3,Met,2,Resolved,No
+TKT-0080,2025-02-16,Live Chat,Integrations,P1,North America,Knowledge Services,1.0,7.3,Met,5,Resolved,No
+TKT-0097,2025-02-16,Phone,Technical Support,P4,South America,Technical Support,10.6,34.1,Met,4,Resolved,No
+TKT-0229,2025-02-16,Live Chat,How-to,P2,North America,Knowledge Services,5.6,9.5,Missed,4,Resolved,No
+TKT-0106,2025-02-17,Live Chat,Access,P4,EMEA,Customer Success,2.3,36.3,Met,5,Resolved,No
+TKT-0195,2025-02-17,Web Form,Billing,P3,APAC,Technical Support,5.1,15.7,Met,5,Pending,No
+TKT-0214,2025-02-17,Live Chat,Technical Support,P4,EMEA,Customer Success,3.4,48.5,Met,5,Resolved,Yes
+TKT-0039,2025-02-18,Email,Billing,P3,North America,Customer Success,17.4,39.7,Missed,4,Resolved,No
+TKT-0052,2025-02-18,Live Chat,Technical Support,P3,EMEA,Technical Support,22.5,58.1,Missed,3,Resolved,No
+TKT-0198,2025-02-18,Email,Integrations,P3,APAC,Technical Support,10.7,52.2,Met,5,Resolved,No
+TKT-0013,2025-02-19,Email,How-to,P4,EMEA,Technical Support,25.2,88.2,Missed,2,Resolved,Yes
+TKT-0188,2025-02-19,Web Form,Billing,P4,North America,Customer Success,24.5,43.0,Missed,3,Pending,No
+TKT-0179,2025-02-20,Social Media,Access,P4,North America,Customer Success,9.0,27.3,Met,4,Pending,No
+TKT-0075,2025-02-21,Social Media,Technical Support,P2,South America,Knowledge Services,3.3,55.4,Met,5,Resolved,No
+TKT-0256,2025-02-21,Email,Billing,P4,South America,Knowledge Services,12.3,22.0,Met,4,Resolved,No
+TKT-0147,2025-02-22,Phone,Integrations,P3,APAC,Knowledge Services,18.4,51.9,Missed,3,Resolved,No
+TKT-0293,2025-02-22,Live Chat,Integrations,P4,North America,Technical Support,4.3,45.4,Met,5,Resolved,No
+TKT-0295,2025-02-22,Live Chat,Technical Support,P3,South America,Knowledge Services,11.3,57.9,Met,4,Resolved,No
+TKT-0254,2025-02-24,Web Form,Billing,P4,North America,Technical Support,4.2,37.9,Met,4,Open,No
+TKT-0014,2025-02-25,Phone,Billing,P2,North America,Customer Success,5.1,36.9,Missed,2,Open,Yes
+TKT-0070,2025-02-25,Email,How-to,P2,South America,Technical Support,1.3,29.8,Met,5,Resolved,No
+TKT-0174,2025-02-25,Phone,Billing,P4,North America,Technical Support,4.5,57.5,Met,5,Resolved,No
+TKT-0284,2025-02-25,Web Form,Billing,P2,APAC,Technical Support,4.4,92.4,Missed,3,Resolved,Yes
+TKT-0213,2025-02-26,Phone,Billing,P4,North America,Knowledge Services,8.7,12.7,Met,3,Resolved,No
+TKT-0282,2025-02-26,Email,Technical Support,P3,North America,Technical Support,26.4,36.1,Missed,4,Pending,No
+TKT-0018,2025-02-27,Email,Technical Support,P3,APAC,Knowledge Services,23.8,29.8,Missed,4,Pending,No
+TKT-0071,2025-02-27,Live Chat,How-to,P3,APAC,Technical Support,18.0,49.8,Missed,5,Resolved,No
+TKT-0127,2025-02-27,Phone,Billing,P2,North America,Knowledge Services,3.4,32.3,Met,5,Resolved,No
+TKT-0059,2025-02-28,Live Chat,Technical Support,P1,North America,Knowledge Services,1.0,33.9,Met,5,Pending,No
+TKT-0189,2025-03-02,Email,Technical Support,P3,EMEA,Knowledge Services,7.3,10.5,Met,4,Resolved,No
+TKT-0076,2025-03-03,Live Chat,Billing,P4,South America,Technical Support,21.1,28.3,Met,5,Pending,No
+TKT-0008,2025-03-04,Phone,Integrations,P3,North America,Technical Support,27.7,79.3,Missed,3,Open,No
+TKT-0207,2025-03-04,Live Chat,Access,P2,North America,Knowledge Services,1.9,42.6,Met,3,Resolved,No
+TKT-0002,2025-03-05,Email,Technical Support,P3,North America,Customer Success,24.5,35.5,Missed,1,Resolved,No
+TKT-0283,2025-03-05,Live Chat,Access,P2,EMEA,Customer Success,5.4,60.1,Missed,1,Resolved,No
+TKT-0098,2025-03-06,Web Form,Access,P4,North America,Knowledge Services,20.5,30.0,Met,3,Resolved,No
+TKT-0140,2025-03-06,Phone,Integrations,P1,EMEA,Technical Support,2.2,72.3,Missed,4,Resolved,Yes
+TKT-0160,2025-03-08,Live Chat,Billing,P3,South America,Knowledge Services,2.0,52.1,Met,4,Resolved,No
+TKT-0073,2025-03-09,Social Media,Billing,P3,APAC,Technical Support,23.5,65.3,Missed,4,Resolved,No
+TKT-0157,2025-03-09,Live Chat,How-to,P3,South America,Customer Success,19.6,69.6,Missed,5,Pending,No
+TKT-0056,2025-03-11,Live Chat,How-to,P4,North America,Technical Support,20.7,22.3,Met,5,Resolved,No
+TKT-0203,2025-03-11,Email,How-to,P3,South America,Customer Success,12.9,23.3,Missed,3,Pending,No
+TKT-0091,2025-03-12,Web Form,How-to,P3,South America,Technical Support,16.6,25.7,Missed,2,Resolved,No
+TKT-0151,2025-03-12,Live Chat,Technical Support,P2,South America,Technical Support,3.2,23.9,Met,5,Resolved,No
+TKT-0197,2025-03-12,Phone,How-to,P2,South America,Customer Success,4.4,51.3,Missed,1,Resolved,No
+TKT-0219,2025-03-12,Live Chat,Access,P2,North America,Knowledge Services,0.9,24.3,Met,3,Open,No
+TKT-0236,2025-03-14,Web Form,Billing,P3,APAC,Technical Support,3.6,34.9,Met,4,Resolved,No
+TKT-0250,2025-03-14,Email,Technical Support,P3,EMEA,Knowledge Services,4.9,29.9,Met,4,Pending,No
+TKT-0227,2025-03-15,Live Chat,Access,P2,South America,Knowledge Services,0.7,35.7,Met,4,Open,No
+TKT-0086,2025-03-16,Live Chat,How-to,P1,APAC,Technical Support,2.5,11.8,Missed,4,Resolved,No
+TKT-0132,2025-03-16,Live Chat,Integrations,P3,APAC,Customer Success,12.0,30.3,Met,4,Resolved,No
+TKT-0242,2025-03-16,Live Chat,Access,P2,EMEA,Customer Success,6.2,54.9,Missed,4,Open,No
+TKT-0245,2025-03-16,Social Media,Integrations,P2,APAC,Customer Success,1.0,52.3,Met,4,Resolved,No
+TKT-0119,2025-03-17,Email,How-to,P3,South America,Customer Success,26.3,37.4,Missed,4,Resolved,No
+TKT-0126,2025-03-17,Web Form,Access,P4,EMEA,Knowledge Services,5.4,25.5,Met,5,Resolved,No
+TKT-0210,2025-03-17,Live Chat,How-to,P1,APAC,Technical Support,1.1,52.2,Missed,4,Resolved,No
+TKT-0239,2025-03-17,Web Form,Billing,P3,South America,Technical Support,18.2,51.9,Missed,4,Resolved,No
+TKT-0269,2025-03-17,Email,Access,P3,EMEA,Technical Support,12.7,47.1,Missed,4,Open,No
+TKT-0010,2025-03-18,Live Chat,Access,P2,South America,Customer Success,3.5,23.3,Met,4,Resolved,No
+TKT-0139,2025-03-18,Web Form,Technical Support,P4,EMEA,Customer Success,11.6,68.1,Met,4,Resolved,Yes
+TKT-0150,2025-03-18,Web Form,Access,P3,North America,Knowledge Services,23.9,36.2,Missed,4,Resolved,No
+TKT-0108,2025-03-19,Live Chat,How-to,P4,EMEA,Knowledge Services,10.5,65.0,Met,4,Resolved,No
+TKT-0134,2025-03-19,Live Chat,How-to,P3,South America,Knowledge Services,19.8,45.4,Missed,4,Open,No
+TKT-0048,2025-03-20,Live Chat,How-to,P2,APAC,Knowledge Services,7.2,21.7,Missed,4,Resolved,No
+TKT-0061,2025-03-20,Email,Technical Support,P4,North America,Knowledge Services,22.9,29.7,Met,4,Resolved,No
+TKT-0185,2025-03-20,Phone,Billing,P1,EMEA,Customer Success,0.7,21.4,Met,4,Resolved,No
+TKT-0028,2025-03-21,Web Form,Integrations,P3,EMEA,Technical Support,25.3,34.1,Missed,5,Resolved,No
+TKT-0291,2025-03-21,Live Chat,Technical Support,P2,South America,Technical Support,1.5,97.7,Met,3,Resolved,Yes
+TKT-0031,2025-03-22,Phone,Integrations,P3,South America,Technical Support,13.2,32.6,Missed,1,Open,No
+TKT-0169,2025-03-22,Live Chat,How-to,P3,South America,Technical Support,11.8,16.9,Met,5,Open,No
+TKT-0262,2025-03-23,Live Chat,Integrations,P3,APAC,Technical Support,25.4,31.7,Missed,5,Resolved,No
+TKT-0007,2025-03-26,Phone,Integrations,P3,North America,Customer Success,23.4,77.4,Missed,3,Open,No
+TKT-0159,2025-03-26,Live Chat,Technical Support,P2,North America,Technical Support,6.4,14.1,Missed,2,Resolved,Yes
+TKT-0112,2025-03-27,Live Chat,How-to,P3,APAC,Knowledge Services,15.3,50.8,Missed,2,Open,No
+TKT-0259,2025-03-27,Email,Integrations,P4,APAC,Customer Success,6.3,23.3,Met,5,Resolved,No
+TKT-0175,2025-03-28,Phone,Integrations,P1,APAC,Customer Success,0.6,85.8,Met,5,Open,Yes
+TKT-0046,2025-03-29,Email,Technical Support,P4,South America,Knowledge Services,20.6,41.6,Met,4,Resolved,No
+TKT-0055,2025-03-29,Live Chat,Access,P4,South America,Technical Support,11.3,43.7,Met,4,Resolved,No
+TKT-0105,2025-03-29,Phone,How-to,P4,North America,Technical Support,11.1,103.4,Met,5,Resolved,Yes
+TKT-0288,2025-03-29,Web Form,Integrations,P3,EMEA,Technical Support,15.0,52.9,Missed,2,Resolved,No
+TKT-0128,2025-03-30,Live Chat,Billing,P3,APAC,Knowledge Services,20.7,36.3,Missed,5,Resolved,No
+TKT-0022,2025-03-31,Web Form,Access,P3,EMEA,Knowledge Services,22.7,55.9,Missed,4,Resolved,No
+TKT-0233,2025-04-02,Web Form,Access,P3,APAC,Technical Support,5.2,8.9,Met,5,Open,No
+TKT-0019,2025-04-03,Live Chat,Billing,P3,EMEA,Technical Support,25.2,76.8,Missed,2,Resolved,Yes
+TKT-0066,2025-04-03,Live Chat,Integrations,P3,North America,Customer Success,22.9,59.8,Missed,1,Resolved,No
+TKT-0201,2025-04-04,Email,Integrations,P2,EMEA,Customer Success,5.6,49.9,Missed,4,Resolved,Yes
+TKT-0238,2025-04-04,Phone,Access,P2,North America,Knowledge Services,7.0,64.0,Missed,4,Resolved,Yes
+TKT-0281,2025-04-04,Social Media,How-to,P2,South America,Knowledge Services,0.5,52.0,Met,5,Resolved,Yes
+TKT-0196,2025-04-06,Web Form,Billing,P2,North America,Knowledge Services,2.4,19.4,Met,5,Resolved,No
+TKT-0273,2025-04-07,Email,Technical Support,P3,APAC,Technical Support,13.8,43.9,Missed,3,Resolved,No
+TKT-0109,2025-04-08,Email,Billing,P2,South America,Technical Support,3.8,32.6,Met,4,Resolved,No
+TKT-0146,2025-04-08,Web Form,Access,P2,APAC,Knowledge Services,1.4,40.7,Met,4,Open,No
+TKT-0154,2025-04-08,Email,Billing,P3,APAC,Customer Success,22.2,38.9,Missed,4,Pending,No
+TKT-0206,2025-04-09,Live Chat,Access,P4,South America,Knowledge Services,27.5,73.1,Missed,2,Resolved,No
+TKT-0218,2025-04-09,Live Chat,Technical Support,P3,EMEA,Customer Success,18.0,60.6,Missed,5,Resolved,No
+TKT-0297,2025-04-09,Phone,How-to,P2,EMEA,Customer Success,1.5,32.5,Met,4,Resolved,No
+TKT-0011,2025-04-10,Email,Integrations,P3,North America,Knowledge Services,17.4,24.4,Missed,5,Resolved,No
+TKT-0131,2025-04-10,Email,Technical Support,P1,North America,Customer Success,0.3,90.5,Met,5,Resolved,Yes
+TKT-0149,2025-04-11,Email,Access,P4,APAC,Knowledge Services,17.1,44.9,Met,5,Resolved,No
+TKT-0187,2025-04-11,Live Chat,Integrations,P3,North America,Knowledge Services,21.6,48.2,Missed,4,Resolved,No
+TKT-0222,2025-04-11,Live Chat,How-to,P4,South America,Customer Success,24.0,61.6,Met,4,Resolved,No
+TKT-0104,2025-04-13,Live Chat,How-to,P4,EMEA,Customer Success,6.7,50.8,Met,2,Resolved,No
+TKT-0173,2025-04-14,Live Chat,How-to,P4,EMEA,Knowledge Services,15.6,60.2,Met,3,Open,No
+TKT-0193,2025-04-15,Web Form,Integrations,P1,North America,Customer Success,2.1,79.7,Missed,5,Pending,Yes
+TKT-0094,2025-04-16,Phone,Technical Support,P4,EMEA,Technical Support,25.0,78.0,Missed,2,Resolved,No
+TKT-0155,2025-04-16,Phone,Billing,P2,South America,Technical Support,1.3,27.8,Met,5,Resolved,No
+TKT-0136,2025-04-17,Email,Integrations,P3,EMEA,Technical Support,5.7,13.3,Met,5,Resolved,No
+TKT-0272,2025-04-18,Email,Billing,P3,North America,Knowledge Services,16.5,67.3,Missed,3,Resolved,No
+TKT-0033,2025-04-19,Live Chat,Billing,P3,APAC,Customer Success,22.5,40.7,Missed,1,Pending,No
+TKT-0082,2025-04-19,Web Form,Billing,P3,APAC,Technical Support,25.9,37.2,Missed,1,Open,No
+TKT-0084,2025-04-19,Live Chat,Access,P3,APAC,Knowledge Services,2.4,56.3,Met,4,Resolved,No
+TKT-0211,2025-04-19,Email,Access,P3,North America,Customer Success,5.3,17.2,Met,5,Resolved,No
+TKT-0133,2025-04-20,Live Chat,Technical Support,P3,APAC,Knowledge Services,21.0,48.0,Missed,2,Resolved,No
+TKT-0216,2025-04-20,Email,Billing,P1,South America,Technical Support,1.7,5.4,Missed,4,Resolved,Yes
+TKT-0230,2025-04-21,Email,How-to,P3,North America,Customer Success,4.1,51.5,Met,5,Resolved,No
+TKT-0038,2025-04-22,Email,Technical Support,P2,South America,Technical Support,1.0,10.4,Met,4,Resolved,Yes
+TKT-0158,2025-04-22,Live Chat,How-to,P3,APAC,Customer Success,18.5,23.1,Missed,2,Resolved,No
+TKT-0121,2025-04-23,Phone,How-to,P3,APAC,Knowledge Services,5.3,48.3,Met,5,Resolved,No
+TKT-0294,2025-04-23,Live Chat,Billing,P4,APAC,Knowledge Services,20.8,33.0,Met,2,Resolved,No
+TKT-0261,2025-04-26,Live Chat,Technical Support,P3,North America,Customer Success,13.8,53.4,Missed,3,Resolved,No
+TKT-0200,2025-04-27,Web Form,Access,P1,South America,Customer Success,1.1,5.7,Missed,1,Resolved,Yes
+TKT-0130,2025-04-28,Web Form,Access,P1,South America,Technical Support,1.3,52.5,Missed,4,Resolved,No
+TKT-0178,2025-04-28,Phone,Billing,P3,North America,Customer Success,2.0,13.2,Met,5,Resolved,No
+TKT-0257,2025-04-29,Social Media,Access,P3,North America,Customer Success,13.6,28.0,Missed,4,Resolved,No
+TKT-0167,2025-04-30,Live Chat,Integrations,P3,EMEA,Customer Success,22.5,24.5,Missed,3,Resolved,No
+TKT-0225,2025-04-30,Email,Access,P2,North America,Technical Support,2.2,15.2,Met,5,Resolved,No
+TKT-0258,2025-04-30,Live Chat,How-to,P3,APAC,Technical Support,24.1,53.0,Missed,4,Pending,No
+TKT-0054,2025-05-01,Email,How-to,P2,North America,Customer Success,3.5,16.5,Met,5,Resolved,Yes
+TKT-0096,2025-05-01,Email,How-to,P3,South America,Customer Success,23.8,30.6,Missed,1,Resolved,No
+TKT-0194,2025-05-01,Phone,How-to,P1,South America,Knowledge Services,2.0,3.6,Missed,4,Resolved,No
+TKT-0015,2025-05-02,Live Chat,Technical Support,P4,APAC,Customer Success,8.5,44.0,Met,3,Pending,No
+TKT-0212,2025-05-02,Web Form,How-to,P4,EMEA,Customer Success,6.0,23.0,Met,3,Resolved,No
+TKT-0017,2025-05-03,Phone,How-to,P3,APAC,Knowledge Services,5.9,58.0,Met,2,Pending,No
+TKT-0156,2025-05-03,Live Chat,Integrations,P3,North America,Technical Support,13.0,18.4,Missed,2,Pending,No
+TKT-0215,2025-05-03,Live Chat,Access,P4,EMEA,Technical Support,1.0,46.3,Met,5,Resolved,No
+TKT-0009,2025-05-04,Phone,Access,P3,South America,Customer Success,20.8,67.2,Missed,2,Resolved,No
+TKT-0032,2025-05-04,Live Chat,Technical Support,P2,APAC,Technical Support,3.0,42.8,Met,5,Resolved,No
+TKT-0063,2025-05-04,Email,Integrations,P2,North America,Knowledge Services,5.4,7.7,Missed,4,Resolved,No
+TKT-0249,2025-05-04,Email,Billing,P3,North America,Knowledge Services,2.5,52.9,Met,5,Resolved,No
+TKT-0290,2025-05-04,Live Chat,Technical Support,P3,APAC,Technical Support,6.7,25.8,Met,5,Resolved,No
+TKT-0141,2025-05-06,Email,Billing,P4,North America,Customer Success,17.6,20.0,Met,1,Resolved,No
+TKT-0078,2025-05-07,Email,Billing,P2,EMEA,Knowledge Services,7.3,52.2,Missed,5,Resolved,No
+TKT-0135,2025-05-07,Live Chat,Access,P4,APAC,Technical Support,7.7,57.2,Met,4,Resolved,No
+TKT-0012,2025-05-08,Live Chat,How-to,P2,South America,Knowledge Services,5.9,30.0,Missed,3,Resolved,No
+TKT-0110,2025-05-08,Phone,Access,P2,EMEA,Customer Success,1.2,43.5,Met,2,Open,No
+TKT-0191,2025-05-08,Email,Access,P1,EMEA,Technical Support,1.1,37.6,Missed,1,Resolved,No
+TKT-0235,2025-05-08,Phone,Technical Support,P2,North America,Customer Success,5.1,16.7,Missed,5,Resolved,No
+TKT-0047,2025-05-09,Email,Technical Support,P3,North America,Technical Support,7.7,37.7,Met,4,Pending,No
+TKT-0292,2025-05-09,Web Form,Access,P3,EMEA,Technical Support,25.2,63.8,Missed,4,Resolved,No
+TKT-0001,2025-05-10,Live Chat,Integrations,P4,South America,Customer Success,11.1,17.6,Met,4,Resolved,No
+TKT-0152,2025-05-10,Live Chat,How-to,P3,North America,Technical Support,26.9,63.0,Missed,5,Resolved,No
+TKT-0276,2025-05-10,Social Media,Billing,P3,South America,Knowledge Services,9.4,11.6,Met,5,Resolved,No
+TKT-0122,2025-05-13,Web Form,Integrations,P3,North America,Knowledge Services,18.2,50.1,Missed,3,Resolved,No
+TKT-0162,2025-05-13,Email,Billing,P2,EMEA,Technical Support,6.0,101.4,Missed,2,Resolved,Yes
+TKT-0050,2025-05-14,Web Form,How-to,P4,EMEA,Knowledge Services,10.3,27.3,Met,5,Pending,No
+TKT-0275,2025-05-14,Live Chat,Access,P2,APAC,Customer Success,1.5,64.8,Met,5,Open,Yes
+TKT-0037,2025-05-15,Live Chat,Billing,P3,EMEA,Technical Support,19.9,43.3,Missed,4,Resolved,No
+TKT-0145,2025-05-15,Live Chat,Billing,P4,APAC,Knowledge Services,10.5,14.0,Met,4,Resolved,No
+TKT-0088,2025-05-16,Live Chat,Access,P2,South America,Knowledge Services,4.7,8.1,Missed,1,Open,No
+TKT-0089,2025-05-16,Email,Technical Support,P3,North America,Customer Success,2.4,20.0,Met,5,Resolved,No
+TKT-0100,2025-05-17,Web Form,How-to,P3,South America,Knowledge Services,24.2,51.3,Missed,3,Resolved,No
+TKT-0228,2025-05-18,Email,Technical Support,P3,South America,Customer Success,15.1,40.4,Missed,2,Resolved,Yes
+TKT-0289,2025-05-18,Email,Billing,P3,EMEA,Technical Support,23.3,51.7,Missed,4,Resolved,No
+TKT-0266,2025-05-19,Live Chat,Technical Support,P4,EMEA,Customer Success,7.4,9.3,Met,2,Resolved,No
+TKT-0286,2025-05-19,Live Chat,Integrations,P2,North America,Knowledge Services,8.1,62.0,Missed,3,Resolved,No
+TKT-0111,2025-05-20,Live Chat,Billing,P2,North America,Knowledge Services,4.3,20.9,Missed,1,Resolved,No
+TKT-0186,2025-05-21,Web Form,Access,P3,EMEA,Customer Success,15.7,32.7,Missed,2,Resolved,No
+TKT-0093,2025-05-22,Live Chat,Technical Support,P3,North America,Knowledge Services,0.5,38.6,Met,4,Resolved,No
+TKT-0148,2025-05-22,Phone,Technical Support,P3,EMEA,Customer Success,11.4,48.6,Met,5,Resolved,No
+TKT-0300,2025-05-22,Live Chat,Technical Support,P1,APAC,Customer Success,0.3,47.3,Met,5,Resolved,Yes
+TKT-0051,2025-05-23,Live Chat,Billing,P2,North America,Knowledge Services,2.4,11.3,Met,3,Resolved,No
+TKT-0072,2025-05-23,Web Form,How-to,P3,APAC,Customer Success,16.3,19.0,Missed,4,Resolved,No
+TKT-0164,2025-05-23,Email,How-to,P3,North America,Customer Success,11.9,60.8,Met,5,Resolved,No
+TKT-0221,2025-05-23,Web Form,Access,P2,South America,Customer Success,8.7,25.4,Missed,4,Resolved,No
+TKT-0248,2025-05-23,Social Media,Technical Support,P1,APAC,Technical Support,1.1,63.4,Missed,2,Resolved,Yes
+TKT-0020,2025-05-24,Social Media,Billing,P3,APAC,Technical Support,18.6,50.9,Missed,4,Resolved,No
+TKT-0217,2025-05-24,Phone,Integrations,P4,South America,Knowledge Services,16.5,49.3,Met,4,Resolved,No
+TKT-0103,2025-05-25,Email,How-to,P4,North America,Knowledge Services,10.5,64.0,Met,5,Resolved,No
+TKT-0153,2025-05-25,Web Form,Access,P4,South America,Customer Success,24.0,122.0,Met,5,Resolved,Yes
+TKT-0171,2025-05-28,Email,Billing,P4,South America,Customer Success,23.6,34.3,Met,4,Pending,No
+TKT-0246,2025-05-28,Web Form,Access,P2,APAC,Knowledge Services,3.7,76.9,Met,5,Pending,Yes
+TKT-0053,2025-05-29,Email,Integrations,P4,South America,Knowledge Services,6.0,7.7,Met,2,Resolved,No
+TKT-0274,2025-05-29,Web Form,How-to,P3,North America,Customer Success,3.3,31.2,Met,5,Resolved,No
+TKT-0004,2025-05-30,Web Form,Integrations,P3,APAC,Customer Success,2.2,42.3,Met,4,Pending,No
+TKT-0043,2025-05-30,Live Chat,Integrations,P4,EMEA,Knowledge Services,20.9,37.0,Met,5,Pending,No
+TKT-0143,2025-05-30,Email,How-to,P2,EMEA,Customer Success,2.0,44.4,Met,5,Resolved,Yes
+TKT-0260,2025-06-01,Email,Integrations,P4,North America,Knowledge Services,25.9,64.4,Missed,3,Resolved,Yes
+TKT-0035,2025-06-02,Web Form,How-to,P3,EMEA,Customer Success,25.4,66.2,Missed,5,Pending,No
+TKT-0267,2025-06-02,Web Form,Technical Support,P4,APAC,Technical Support,18.6,68.6,Met,4,Resolved,No
+TKT-0208,2025-06-03,Web Form,Integrations,P3,South America,Technical Support,12.9,15.1,Missed,5,Resolved,No
+TKT-0240,2025-06-03,Web Form,Technical Support,P3,North America,Customer Success,3.3,35.4,Met,4,Resolved,No
+TKT-0226,2025-06-04,Email,Integrations,P2,North America,Knowledge Services,0.4,20.0,Met,5,Resolved,No
+TKT-0209,2025-06-05,Web Form,Technical Support,P3,North America,Customer Success,7.9,56.7,Met,5,Resolved,No
+TKT-0176,2025-06-06,Live Chat,Integrations,P2,South America,Knowledge Services,1.9,47.5,Met,4,Resolved,No
+TKT-0049,2025-06-08,Phone,Integrations,P3,APAC,Customer Success,20.6,25.7,Missed,3,Pending,No
+TKT-0168,2025-06-08,Email,Integrations,P3,South America,Knowledge Services,5.3,58.0,Met,5,Pending,No
+TKT-0079,2025-06-09,Live Chat,Access,P2,South America,Customer Success,4.0,53.5,Met,4,Resolved,No
+TKT-0118,2025-06-09,Email,Integrations,P3,South America,Knowledge Services,25.2,32.3,Missed,5,Resolved,No
+TKT-0026,2025-06-10,Email,How-to,P3,North America,Technical Support,18.9,25.1,Missed,5,Resolved,Yes
+TKT-0129,2025-06-12,Email,Billing,P3,South America,Technical Support,0.8,13.4,Met,4,Resolved,No
+TKT-0060,2025-06-13,Live Chat,Integrations,P1,EMEA,Customer Success,1.4,35.9,Missed,2,Resolved,Yes
+TKT-0045,2025-06-14,Live Chat,Integrations,P3,APAC,Customer Success,27.1,39.7,Missed,5,Open,No
+TKT-0081,2025-06-14,Live Chat,How-to,P4,APAC,Customer Success,20.4,27.9,Met,5,Resolved,No
+TKT-0083,2025-06-14,Phone,Access,P1,South America,Technical Support,2.4,5.2,Missed,5,Resolved,No
+TKT-0025,2025-06-16,Phone,Access,P3,EMEA,Technical Support,7.4,25.9,Met,5,Resolved,No
+TKT-0042,2025-06-17,Live Chat,Billing,P3,EMEA,Technical Support,27.8,69.2,Missed,3,Resolved,No
+TKT-0244,2025-06-17,Live Chat,Access,P3,EMEA,Customer Success,16.1,18.3,Missed,2,Pending,No
+TKT-0299,2025-06-17,Live Chat,Technical Support,P3,North America,Customer Success,4.9,49.9,Met,5,Pending,No
+TKT-0204,2025-06-19,Web Form,Access,P4,North America,Technical Support,13.4,52.3,Met,4,Resolved,No
+TKT-0183,2025-06-20,Web Form,Access,P2,APAC,Knowledge Services,2.9,19.8,Met,3,Resolved,No
+TKT-0223,2025-06-20,Phone,Technical Support,P3,North America,Technical Support,14.8,21.0,Missed,5,Resolved,No
+TKT-0224,2025-06-20,Phone,Integrations,P3,South America,Customer Success,21.2,105.8,Missed,4,Resolved,Yes
+TKT-0251,2025-06-20,Email,Billing,P2,APAC,Technical Support,0.8,19.7,Met,5,Pending,No
+TKT-0101,2025-06-21,Web Form,Access,P3,South America,Technical Support,26.6,28.4,Missed,3,Resolved,No
+TKT-0107,2025-06-21,Email,Access,P4,North America,Customer Success,10.2,50.7,Met,3,Resolved,Yes
+TKT-0177,2025-06-22,Web Form,Technical Support,P2,South America,Technical Support,1.1,2.4,Met,4,Resolved,No
+TKT-0090,2025-06-23,Live Chat,How-to,P3,South America,Customer Success,19.9,38.5,Missed,3,Resolved,No
+TKT-0166,2025-06-23,Web Form,How-to,P1,APAC,Customer Success,2.0,87.6,Missed,5,Open,Yes
+TKT-0115,2025-06-24,Live Chat,How-to,P3,South America,Customer Success,14.9,88.0,Missed,5,Resolved,Yes
+TKT-0125,2025-06-24,Email,Integrations,P1,EMEA,Technical Support,0.8,39.9,Met,4,Pending,No
+TKT-0074,2025-06-25,Web Form,Technical Support,P4,South America,Customer Success,8.9,59.1,Met,3,Pending,No
+TKT-0113,2025-06-25,Email,Billing,P2,North America,Customer Success,8.7,52.0,Missed,2,Open,No
+TKT-0027,2025-06-26,Live Chat,Integrations,P4,North America,Customer Success,20.0,33.6,Met,4,Resolved,No
+TKT-0040,2025-06-26,Email,Integrations,P3,South America,Technical Support,13.6,33.8,Missed,4,Resolved,No
+TKT-0036,2025-06-27,Email,Access,P4,APAC,Knowledge Services,25.8,80.1,Missed,3,Resolved,No
+TKT-0138,2025-06-28,Phone,Billing,P3,South America,Technical Support,21.7,73.1,Missed,5,Pending,No
+TKT-0237,2025-06-28,Social Media,Technical Support,P3,EMEA,Customer Success,20.5,65.1,Missed,5,Resolved,No
+TKT-0265,2025-06-28,Web Form,Billing,P2,South America,Knowledge Services,6.4,8.3,Missed,3,Resolved,No
+TKT-0124,2025-06-30,Email,Technical Support,P4,South America,Knowledge Services,12.1,49.7,Met,4,Resolved,No
